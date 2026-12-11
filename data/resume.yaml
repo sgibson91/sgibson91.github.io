@@ -23,7 +23,7 @@ professionalExperience:
       location: "Hybrid, UK"
       roles:
         - position: "Senior Platform Engineer"
-          dates: "Dec 2025 - <i>present</i>"
+          dates: "Dec 2025 - present"
           details: |1-
             - Built and ran Renovate for the business unit's GitLab instance,
               starting from no automation. For the Platform's Terraform and Helm
