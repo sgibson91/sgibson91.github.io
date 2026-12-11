@@ -14,7 +14,26 @@ animated fadeInDown"><li class=footer__item>&copy;
 <span aria-hidden=true class=navbar-burger__line></span></a><nav class=nav><ul class=nav__list id=navMenu><li class=nav__list-item><a href=/ title>Home</a></li><li class=nav__list-item><a class=nav__link--active href=/resume/ title>Resumé</a></li><li class=nav__list-item><a href=/bios/ title>Bios</a></li><li class=nav__list-item><a href=/blog/ title>Blog</a></li><li class=nav__list-item><a href=/series/ title>Series</a></li><li class=nav__list-item><a href=/tags/ title>Tags</a></li></ul><ul class="nav__list nav__list--end"><li class=nav__list-item><div class=themeswitch><a title="Switch Theme"><i class="fas fa-adjust fa-fw" aria-hidden=true></i></a></div></li></ul></nav></div></header><div class="archive
 animated fadeInDown"><div><h2>Profile</h2><p class=markdownify>Sarah Gibson is a Platform Engineer with seven years&rsquo; experience in Kubernetes
 and cloud environments. She builds robust systems for research and education,
-and has supported public infrastructure for sharing environments.</p></div><div><h2>Professional Experience</h2><ul><li><b><a href=https://2i2c.org>2i2c: The International Interactive Computing Collaboration</a></b> &#183; <i>Remote, UK</i></li><ul><li><b>Open Source Infrastructure Engineer</b> &#183; <i>Jun. 2021 - May 2025</i></li><ul><li>Designed and deployed infrastructure across multiple cloud vendors
+and has supported public infrastructure for sharing environments.</p></div><div><h2>Professional Experience</h2><ul><li><b>E.ON UK Digital Technology</b> &#183; <i>Hybrid, UK</i></li><ul><li><b>Senior Platform Engineer</b> &#183; <i>Dec 2025 - present</i></li><ul><li>Built and ran Renovate for the business unit&rsquo;s GitLab instance,
+starting from no automation. For the Platform&rsquo;s Terraform and Helm
+repos, it now has a shared config, 50-job parallel runs, a weekly
+backlog trend metric, and auto-approve and auto-merge for low-risk
+updates. I handed it to the team rota with documentation.</li><li>Led the Renovate migration from gitlab.com to a Geo-secondary E.ON
+GitLab with no gap in service. I root-caused silent failures,
+including credentials dropped on a redirect that broke dependency
+updates in 29 repos. I fixed them with a custom manager and
+documented the workarounds.</li><li>Kept the EKS fleet current across dev and prod blue/green clusters.
+This covered upgrading Kubernetes 1.33 to 1.36, Karpenter, the AWS
+Load Balancer Controller v3 and major provider upgrades. I also
+added a parallel blue/green Terraform apply to the CI templates.</li><li>Delivered the infrastructure for the AI platform including CI
+runners, IAM, AWS accounts and EKS clusters, with cross-cluster
+access over VPC Lattice.</li><li>Built self-service for LiteLLM API keys, tracking them as code with
+drift handling and automated key delivery, plus a developer portal
+with request forms, a model catalog and spend reporting. This cut
+manual requests to the platform team completely.</li><li>Remediated various CVEs with a staged rollout (canary, dev, then
+prod) across every environment.</li><li>Diagnosed recurring reliability issues, including DiskPressure from
+undersized node volumes and unreachable ALBs. I designed fixes that
+don&rsquo;t change behaviour for other consumers.</li></ul></ul>&nbsp;<li><b><a href=https://2i2c.org>2i2c: The International Interactive Computing Collaboration</a></b> &#183; <i>Remote, UK</i></li><ul><li><b>Open Source Infrastructure Engineer</b> &#183; <i>Jun. 2021 - May 2025</i></li><ul><li>Designed and deployed infrastructure across multiple cloud vendors
 using Infrastructure-as-Code principles with Terraform, reducing
 provisioning time for new client services to under one day.</li><li>Developed a Python-based application to create and manage Google
 Filestore backups, ensuring all clients on GCP infrastructure
