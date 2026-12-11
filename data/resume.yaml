@@ -19,6 +19,38 @@ professionalExperience:
   type: experience
   title: "Professional Experience"
   list:
+    - company: "E.ON UK Digital Technology"
+      location: "Hybrid, UK"
+      roles:
+        - position: "Senior Platform Engineer"
+          dates: "Dec 2025 - present"
+          details: |1-
+            - Built and ran Renovate for the business unit's GitLab instance,
+              starting from no automation. For the Platform's Terraform and Helm
+              repos, it now has a shared config, 50-job parallel runs, a weekly
+              backlog trend metric, and auto-approve and auto-merge for low-risk
+              updates. I handed it to the team rota with documentation.
+            - Led the Renovate migration from gitlab.com to a Geo-secondary E.ON
+              GitLab with no gap in service. I root-caused silent failures,
+              including credentials dropped on a redirect that broke dependency
+              updates in 29 repos. I fixed them with a custom manager and
+              documented the workarounds.
+            - Kept the EKS fleet current across dev and prod blue/green clusters.
+              This covered upgrading Kubernetes 1.33 to 1.36, Karpenter, the AWS
+              Load Balancer Controller v3 and major provider upgrades. I also
+              added a parallel blue/green Terraform apply to the CI templates.
+            - Delivered the infrastructure for the AI platform including CI
+              runners, IAM, AWS accounts and EKS clusters, with cross-cluster
+              access over VPC Lattice.
+            - Built self-service for LiteLLM API keys, tracking them as code with
+              drift handling and automated key delivery, plus a developer portal
+              with request forms, a model catalog and spend reporting. This cut
+              manual requests to the platform team completely.
+            - Remediated various CVEs with a staged rollout (canary, dev, then
+              prod) across every environment.
+            - Diagnosed recurring reliability issues, including DiskPressure from
+              undersized node volumes and unreachable ALBs. I designed fixes that
+              don't change behaviour for other consumers.
     - company: "2i2c: The International Interactive Computing Collaboration"
       url: "https://2i2c.org"
       location: "Remote, UK"
