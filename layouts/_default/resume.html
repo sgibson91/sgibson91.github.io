@@ -6,9 +6,9 @@
       animated fadeInDown
     {{ end }}"
   >
-  {{ range $section := .Site.Data.resume.showSections }}
+  {{ range $section := hugo.Data.resume.showSections }}
     {{ $sectionKey := . }}
-    {{ $section := index $.Site.Data.resume $sectionKey }}
+    {{ $section := index hugo.Data.resume $sectionKey }}
     <div>{{ partial (print "resume/" $section.type) $section }}</div>
   {{ end }}
   </div>
