@@ -63,4 +63,4 @@ Even with full knowledge of what is happening, the hairs on the back of my neck 
 
 An hour later we found ourselves asking why all the lights were on in the apartment when the brightness of a 5pm summer evening in a high latitude country had returned!
 
-[1]: We would've had a better show in the UK which was experiencing a heatwave at the time, so had clear skies, and got very close to totality.
+[^1]: We would've had a better show in the UK which was experiencing a heatwave at the time, so had clear skies, and got very close to totality.
