@@ -50,7 +50,7 @@ We decided not to visit the Blue Lagoon south of Reykjavik since these kinds of 
 
 {{< figure
   src="/images/blog/2026/forest-lagoon.jpg"
-  width=200 height=350
+  width=250 height=350
   alt="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
   caption="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
 >}}
