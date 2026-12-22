@@ -38,6 +38,7 @@ Thankfully, the hike down felt faster (now we know how long and how far), and th
 
 {{< figure
   src="/images/blog/2026/hot-cold-river.jpg"
+  width=400 height=350
   alt="My friend Ben and I enjoying Iceland's hot/cold river"
   caption="My friend Ben and I enjoying Iceland's hot/cold river"
 >}}
@@ -49,6 +50,7 @@ We decided not to visit the Blue Lagoon south of Reykjavik since these kinds of 
 
 {{< figure
   src="/images/blog/2026/forest-lagoon.jpg"
+  width=400 height=350
   alt="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
   caption="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
 >}}
