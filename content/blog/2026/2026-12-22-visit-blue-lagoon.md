@@ -38,6 +38,7 @@ Thankfully, the hike down felt faster (now we know how long and how far), and th
 
 {{< figure
   src="/images/blog/2026/hot-cold-river.jpg"
+  width=200 height=350
   alt="My friend Ben and I enjoying Iceland's hot/cold river"
   caption="My friend Ben and I enjoying Iceland's hot/cold river"
 >}}
@@ -49,6 +50,7 @@ We decided not to visit the Blue Lagoon south of Reykjavik since these kinds of 
 
 {{< figure
   src="/images/blog/2026/forest-lagoon.jpg"
+  width=250 height=350
   alt="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
   caption="A selfie of me in Forest Lagoon with the trees behind me at the edge of the pool"
 >}}
@@ -61,4 +63,4 @@ Even with full knowledge of what is happening, the hairs on the back of my neck 
 
 An hour later we found ourselves asking why all the lights were on in the apartment when the brightness of a 5pm summer evening in a high latitude country had returned!
 
-[1]: We would've had a better show in the UK which was experiencing a heatwave at the time, so had clear skies, and got very close to totality.
+[^1]: We would've had a better show in the UK which was experiencing a heatwave at the time, so had clear skies, and got very close to totality.
